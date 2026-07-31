@@ -1,0 +1,6 @@
+{
+    "name": "softmech/ecommerce",
+    "require": {
+        "razorpay/razorpay": "^2.9"
+    }
+}
