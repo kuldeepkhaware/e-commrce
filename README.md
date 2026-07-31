@@ -1,55 +1,124 @@
-# E-Commerce Website
+# 🛒 E-Commerce Management System
 
-A complete PHP & MySQL based E-Commerce Website.
+A complete E-Commerce Management System developed using **Core PHP**, **MySQL**, **Bootstrap**, and **JavaScript**. The project follows a modular architecture with secure authentication, dynamic product management, shopping cart, online payment integration, and an admin dashboard.
 
-## Features
+---
 
+## 🚀 Features
+
+### Customer Module
 - User Registration & Login
-- Product Management
-- Category Management
+- Product Search & Filtering
+- Product Details Page
 - Shopping Cart
-- Checkout System
-- Razorpay Payment Gateway
+- Wishlist
+- Checkout Process
+- Razorpay Payment Integration
 - Cash on Delivery (COD)
+- Order History
+- Profile Management
+
+### Admin Module
+- Secure Admin Authentication
+- Dashboard Analytics
+- Product CRUD
+- Category Management
+- Brand Management
 - Order Management
-- Customer Dashboard
-- Admin Panel
-- Responsive Design
+- Customer Management
+- Banner Management
+- Coupon Management
+- Reports
 
-## Technology Used
+---
 
-- Core PHP
+## 💻 Technology Stack
+
+- PHP 8.x
 - MySQL
 - HTML5
 - CSS3
 - Bootstrap
 - JavaScript
 - jQuery
+- AJAX
+- Composer
 
-## Installation
+---
 
-1. Clone the repository
+## 📂 Project Structure
+
+```
+admin/
+assets/
+css/
+img/
+js/
+payment/
+plugins/
+vendor/
+```
+
+---
+
+## ⚡ Installation
 
 ```bash
 git clone https://github.com/kuldeepkhaware/e-commrce.git
 ```
 
-2. Copy the project to XAMPP `htdocs` folder.
+Import the MySQL database and configure the database connection.
 
-3. Import the database into MySQL.
-
-4. Update database credentials in the configuration file.
-
-5. Start Apache & MySQL and open:
+Run the project using XAMPP:
 
 ```
 http://localhost/ecommerce
 ```
 
-## Author
+---
+
+## 🔒 Security
+
+- Session Based Authentication
+- SQL Injection Protection
+- Input Validation
+- Password Encryption
+- Secure Payment Workflow
+
+---
+
+## 📸 Screenshots
+
+- Admin Dashboard
+- Product Listing
+- Product Details
+- Shopping Cart
+- Checkout
+- Payment Gateway
+
+---
+
+## 👨‍💻 Developer
 
 **Kuldeep Khaware**
 
 Senior PHP Developer
 
-GitHub: https://github.com/kuldeepkhaware
+### Skills
+
+- Core PHP
+- Laravel
+- CodeIgniter
+- MySQL
+- REST API Development
+- MVC Architecture
+- Bootstrap
+- jQuery
+- Git & GitHub
+
+GitHub Profile:
+https://github.com/kuldeepkhaware
+
+---
+
+⭐ If you like this project, don't forget to star the repository.
