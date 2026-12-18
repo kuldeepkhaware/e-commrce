@@ -72,54 +72,50 @@ The E-Commerce Management System is designed to simplify online shopping and bus
 
 ### 🛠️ Technologies Used
 
-### 💻 Technology Stack
-
 <p align="left">
-  <img src="https://cdn.simpleicons.org/php/777BB4" width="50" height="50" alt="PHP"/>
-  <img src="https://cdn.simpleicons.org/mysql/4479A1" width="50" height="50" alt="MySQL"/>
-  <img src="https://cdn.simpleicons.org/html5/E34F26" width="50" height="50" alt="HTML5"/>
-  <img src="https://cdn.simpleicons.org/css/1572B6" width="50" height="50" alt="CSS3"/>
-  <img src="https://cdn.simpleicons.org/bootstrap/7952B3" width="50" height="50" alt="Bootstrap"/>
-  <img src="https://cdn.simpleicons.org/javascript/F7DF1E" width="50" height="50" alt="JavaScript"/>
-  <img src="https://cdn.simpleicons.org/jquery/0769AD" width="50" height="50" alt="jQuery"/>
-  <img src="https://cdn.simpleicons.org/git/F05032" width="50" height="50" alt="Git"/>
-  <img src="https://cdn.simpleicons.org/github/181717" width="50" height="50" alt="GitHub"/>
- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg"
-     width="50" height="50" alt="VS Code">
-  <img src="https://cdn.simpleicons.org/postman/FF6C37" width="50" height="50" alt="Postman"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" width="50" height="50" alt="PHP"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="50" height="50" alt="MySQL"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="50" height="50" alt="HTML5"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="50" height="50" alt="CSS3"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" width="50" height="50" alt="Bootstrap"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="50" height="50" alt="JavaScript"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jquery/jquery-original.svg" width="50" height="50" alt="jQuery"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="50" height="50" alt="Git"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="50" height="50" alt="GitHub"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="50" height="50" alt="VS Code"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/composer/composer-original.svg" width="50" height="50" alt="Composer"/>
 </p>
 
 ### ⚙️ Backend Development
 
-| Technology                                                                                                     | Description                             |
-| -------------------------------------------------------------------------------------------------------------- | --------------------------------------- |
-|   <img src="https://cdn.simpleicons.org/php/777BB4" width="50" height="50" alt="PHP"/> **PHP 8.x**   | Backend Development & Server-Side Logic |
-| \<img src="[https://skillicons.dev/icons?i=mysql](https://skillicons.dev/icons?i=mysql)" width="35"> **MySQL** | Database Design & Management            |
-| \<img src="[https://skillicons.dev/icons?i=php](https://skillicons.dev/icons?i=php)" width="35"> **Composer**  | PHP Dependency Management               |
+| Technology | Description |
+|---|---|
+| PHP 8.x | Backend Development & Server-Side Logic |
+| MySQL | Database Design & Management |
+| Composer | PHP Dependency Management |
+| AJAX | Asynchronous Data Processing |
 
 ### 🎨 Frontend Development
 
-| Technology                                                                                                                 | Description                  |
-| -------------------------------------------------------------------------------------------------------------------------- | ---------------------------- |
-| \<img src="[https://skillicons.dev/icons?i=html](https://skillicons.dev/icons?i=html)" width="35"> **HTML5**               | Website Structure            |
-| \<img src="[https://skillicons.dev/icons?i=css](https://skillicons.dev/icons?i=css)" width="35"> **CSS3**                  | Styling & Layout             |
-| \<img src="[https://skillicons.dev/icons?i=bootstrap](https://skillicons.dev/icons?i=bootstrap)" width="35"> **Bootstrap** | Responsive UI Design         |
-| \<img src="[https://skillicons.dev/icons?i=js](https://skillicons.dev/icons?i=js)" width="35"> **JavaScript**              | Interactive Functionality    |
-| \<img src="[https://skillicons.dev/icons?i=jquery](https://skillicons.dev/icons?i=jquery)" width="35"> **jQuery**          | DOM Manipulation & Events    |
-| \<img src="[https://skillicons.dev/icons?i=js](https://skillicons.dev/icons?i=js)" width="35"> **AJAX**                    | Asynchronous Data Processing |
+| Technology | Description |
+|---|---|
+| HTML5 | Website Structure |
+| CSS3 | Styling & Layout |
+| Bootstrap | Responsive UI Design |
+| JavaScript | Interactive Functionality |
+| jQuery | DOM Manipulation & Events |
 
 ### 🔧 Development Tools
 
-| Tool                                                                                                                 | Description                          |
-| -------------------------------------------------------------------------------------------------------------------- | ------------------------------------ |
-| \<img src="[https://skillicons.dev/icons?i=git](https://skillicons.dev/icons?i=git)" width="35"> **Git**             | Version Control                      |
-| \<img src="[https://skillicons.dev/icons?i=github](https://skillicons.dev/icons?i=github)" width="35"> **GitHub**    | Code Hosting & Repository Management |
-| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg"
-     width="50" height="50" alt="VS Code">   | Code Editor                          |
-| \<img src="[https://skillicons.dev/icons?i=postman](https://skillicons.dev/icons?i=postman)" width="35"> **Postman** | API Testing                          |
-| \<img src="[https://skillicons.dev/icons?i=php](https://skillicons.dev/icons?i=php)" width="35"> **Composer**        | Package Management                   |
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="45" height="45" alt="Git"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="45" height="45" alt="GitHub"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="45" height="45" alt="VS Code"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" width="45" height="45" alt="Postman"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/xampp/xampp-original.svg" width="45" height="45" alt="XAMPP"/>
+</p>
 
-### 💳 Payment Technologies
+### 💳 Payment Integration
 
 - Razorpay Payment Gateway
 - Cash on Delivery (COD)
@@ -146,10 +142,10 @@ e-commerce/
 ├── img/                # Product & Website Images
 ├── js/                 # JavaScript Files
 ├── payment/            # Payment Integration
-├── plugins/             # Third-Party Plugins
-├── vendor/              # Composer Dependencies
-├── index.php            # Homepage
-└── README.md             # Project Documentation
+├── plugins/            # Third-Party Plugins
+├── vendor/             # Composer Dependencies
+├── index.php           # Homepage
+└── README.md           # Project Documentation
 ```
 
 ---
@@ -181,8 +177,6 @@ http://localhost/ecommerce
 
 ## 📸 Project Screenshots
 
-The following screenshots can be added to showcase project functionality:
-
 - Admin Dashboard
 - Homepage
 - Product Listing
@@ -204,9 +198,24 @@ Individually designed and developed this E-Commerce Management System, including
 
 ### 💼 Technical Skills
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=php,laravel,codeigniter,mysql,html,css,bootstrap,js,jquery,git,github,docker,aws,redis,postman,vscode&perline=8](https://skillicons.dev/icons?i=php,laravel,codeigniter,mysql,html,css,bootstrap,js,jquery,git,github,docker,aws,redis,postman,vscode\&perline=8)" />
-\</p>
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" width="45" height="45" alt="PHP"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-original.svg" width="45" height="45" alt="Laravel"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/codeigniter/codeigniter-plain.svg" width="45" height="45" alt="CodeIgniter"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="45" height="45" alt="MySQL"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="45" height="45" alt="HTML5"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="45" height="45" alt="CSS3"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" width="45" height="45" alt="Bootstrap"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="45" height="45" alt="JavaScript"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jquery/jquery-original.svg" width="45" height="45" alt="jQuery"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="45" height="45" alt="Git"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="45" height="45" alt="GitHub"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="45" height="45" alt="Docker"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="55" height="45" alt="AWS"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" width="45" height="45" alt="Redis"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" width="45" height="45" alt="Postman"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="45" height="45" alt="VS Code"/>
+</p>
 
 - Core PHP & Object-Oriented PHP
 - Laravel & CodeIgniter
@@ -221,11 +230,8 @@ Individually designed and developed this E-Commerce Management System, including
 - Debugging & Troubleshooting
 
 ### 🔗 GitHub Profile
-## 💻 Technology Stack & Tools
 
-
-
-[https://github.com/kuldeepkhaware](https://github.com/kuldeepkhaware)
+https://github.com/kuldeepkhaware
 
 ---
 
