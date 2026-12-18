@@ -72,7 +72,21 @@ The E-Commerce Management System is designed to simplify online shopping and bus
 
 ### 🛠️ Technologies Used
 
-\<p align="center">   \<img src="[https://skillicons.dev/icons?i=php,mysql,html,css,bootstrap,js,jquery,git,github,vscode,postman,composer&perline=6](https://skillicons.dev/icons?i=php,mysql,html,css,bootstrap,js,jquery,git,github,vscode,postman,composer\&perline=6)" /> \</p>
+### 💻 Technology Stack
+
+<p align="left">
+  <img src="https://cdn.simpleicons.org/php/777BB4" width="50" height="50" alt="PHP"/>
+  <img src="https://cdn.simpleicons.org/mysql/4479A1" width="50" height="50" alt="MySQL"/>
+  <img src="https://cdn.simpleicons.org/html5/E34F26" width="50" height="50" alt="HTML5"/>
+  <img src="https://cdn.simpleicons.org/css/1572B6" width="50" height="50" alt="CSS3"/>
+  <img src="https://cdn.simpleicons.org/bootstrap/7952B3" width="50" height="50" alt="Bootstrap"/>
+  <img src="https://cdn.simpleicons.org/javascript/F7DF1E" width="50" height="50" alt="JavaScript"/>
+  <img src="https://cdn.simpleicons.org/jquery/0769AD" width="50" height="50" alt="jQuery"/>
+  <img src="https://cdn.simpleicons.org/git/F05032" width="50" height="50" alt="Git"/>
+  <img src="https://cdn.simpleicons.org/github/181717" width="50" height="50" alt="GitHub"/>
+  <img src="https://cdn.simpleicons.org/visualstudiocode/007ACC" width="50" height="50" alt="VS Code"/>
+  <img src="https://cdn.simpleicons.org/postman/FF6C37" width="50" height="50" alt="Postman"/>
+</p>
 
 ### ⚙️ Backend Development
 
