@@ -84,7 +84,8 @@ The E-Commerce Management System is designed to simplify online shopping and bus
   <img src="https://cdn.simpleicons.org/jquery/0769AD" width="50" height="50" alt="jQuery"/>
   <img src="https://cdn.simpleicons.org/git/F05032" width="50" height="50" alt="Git"/>
   <img src="https://cdn.simpleicons.org/github/181717" width="50" height="50" alt="GitHub"/>
-  <img src="https://cdn.simpleicons.org/visualstudiocode/007ACC" width="50" height="50" alt="VS Code"/>
+ <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg"
+     width="50" height="50" alt="VS Code">
   <img src="https://cdn.simpleicons.org/postman/FF6C37" width="50" height="50" alt="Postman"/>
 </p>
 
@@ -92,7 +93,7 @@ The E-Commerce Management System is designed to simplify online shopping and bus
 
 | Technology                                                                                                     | Description                             |
 | -------------------------------------------------------------------------------------------------------------- | --------------------------------------- |
-| \<img src="[https://skillicons.dev/icons?i=php](https://skillicons.dev/icons?i=php)" width="35"> **PHP 8.x**   | Backend Development & Server-Side Logic |
+|   <img src="https://cdn.simpleicons.org/php/777BB4" width="50" height="50" alt="PHP"/> **PHP 8.x**   | Backend Development & Server-Side Logic |
 | \<img src="[https://skillicons.dev/icons?i=mysql](https://skillicons.dev/icons?i=mysql)" width="35"> **MySQL** | Database Design & Management            |
 | \<img src="[https://skillicons.dev/icons?i=php](https://skillicons.dev/icons?i=php)" width="35"> **Composer**  | PHP Dependency Management               |
 
@@ -113,7 +114,8 @@ The E-Commerce Management System is designed to simplify online shopping and bus
 | -------------------------------------------------------------------------------------------------------------------- | ------------------------------------ |
 | \<img src="[https://skillicons.dev/icons?i=git](https://skillicons.dev/icons?i=git)" width="35"> **Git**             | Version Control                      |
 | \<img src="[https://skillicons.dev/icons?i=github](https://skillicons.dev/icons?i=github)" width="35"> **GitHub**    | Code Hosting & Repository Management |
-| \<img src="[https://skillicons.dev/icons?i=vscode](https://skillicons.dev/icons?i=vscode)" width="35"> **VS Code**   | Code Editor                          |
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg"
+     width="50" height="50" alt="VS Code">   | Code Editor                          |
 | \<img src="[https://skillicons.dev/icons?i=postman](https://skillicons.dev/icons?i=postman)" width="35"> **Postman** | API Testing                          |
 | \<img src="[https://skillicons.dev/icons?i=php](https://skillicons.dev/icons?i=php)" width="35"> **Composer**        | Package Management                   |
 
